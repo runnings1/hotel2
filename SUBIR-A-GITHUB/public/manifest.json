@@ -1,0 +1,13 @@
+{
+  "name": "Mantenimiento Hoteles",
+  "short_name": "Mantenimiento",
+  "description": "Fichaje y partes de trabajo de mantenimiento",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf8f3",
+  "theme_color": "#0f3d3e",
+  "lang": "es",
+  "icons": [
+    { "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

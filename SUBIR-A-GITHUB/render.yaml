@@ -1,0 +1,27 @@
+# Despliegue en Render (https://render.com)
+#
+# Con este fichero, al conectar el repositorio Render crea sola la web y la
+# base de datos PostgreSQL, y enlaza la variable DATABASE_URL.
+#
+# El plan gratuito de Render apaga el servicio tras 15 minutos sin visitas:
+# la primera pantalla del dia puede tardar ~30 segundos en abrir. Los datos
+# NO se pierden porque viven en PostgreSQL, no en el disco.
+
+services:
+  - type: web
+    name: mantenimiento-hoteles
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: mantenimiento-db
+          property: connectionString
+      - key: ADMIN_PIN
+        sync: false   # escribe aqui tu PIN inicial de 4 digitos en el panel de Render
+
+databases:
+  - name: mantenimiento-db
+    plan: free

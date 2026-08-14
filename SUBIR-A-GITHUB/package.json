@@ -1,0 +1,16 @@
+{
+  "name": "mantenimiento-hoteles",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Control de fichajes y partes de mantenimiento para Hotel Liria y Hotel Puerta de la Serrania",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "pg": "^8.11.5"
+  }
+}
